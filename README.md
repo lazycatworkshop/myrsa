@@ -13,7 +13,6 @@ FROM ubuntu:26.04
 # Install minimal tools to run the test
 RUN apt-get update && apt-get install -y \
     build-essential \
-    make \
     git \
     curl \
     && rm -rf /var/lib/apt/lists/*
